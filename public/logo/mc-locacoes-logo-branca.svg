@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="96" viewBox="0 0 384 96" role="img" aria-label="MC Locações e Serviços">
+  <g transform="translate(2,6)">
+    <rect x="0" y="0" width="84" height="84" rx="16" fill="#075DA8"/>
+    <path d="M42 12 C 58 40, 68 52, 68 66 a 26 26 0 1 1 -52 0 c 0 -14, 10 -26, 26 -54 Z" fill="#ffffff"/>
+    <text x="42" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#075DA8">MC</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700">
+    <text x="100" y="44" font-size="35" fill="#ffffff">MC LOCAÇÃO</text>
+    <text x="100" y="76" font-size="19" fill="#cfe3f5" letter-spacing="3.5" font-weight="600">E SERVIÇOS</text>
+  </g>
+</svg>

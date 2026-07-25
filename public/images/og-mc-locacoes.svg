@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="MC Locações e Serviços">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#062A5E"/>
+      <stop offset="1" stop-color="#075DA8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#F2B619"/>
+  <g font-family="'Barlow Condensed', Arial, sans-serif">
+    <text x="80" y="250" fill="#ffffff" font-size="78" font-weight="700">MC LOCAÇÕES</text>
+    <text x="80" y="330" fill="#F2B619" font-size="78" font-weight="700">E SERVIÇOS</text>
+    <text x="80" y="400" fill="#ffffff" font-size="34" font-family="Arial, sans-serif" opacity="0.9">Bombas • Poços artesianos • Bombeamento solar</text>
+    <text x="80" y="470" fill="#ffffff" font-size="30" font-family="Arial, sans-serif" opacity="0.75">Ituiutaba – MG • (34) 9 9973-3499</text>
+  </g>
+</svg>

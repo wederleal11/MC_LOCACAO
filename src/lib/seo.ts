@@ -5,7 +5,7 @@ import { absoluteUrl } from "./utils";
 export const metadataBase = new URL(site.url);
 
 const defaultOgImage = {
-  url: "/images/og-mc-locacoes.svg",
+  url: "/images/og-mc-locacoes.png",
   width: 1200,
   height: 630,
   alt: `${site.name} — bombas, poços artesianos e bombeamento solar`,

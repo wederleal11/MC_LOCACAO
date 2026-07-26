@@ -1,11 +1,6 @@
 import type { GalleryImage } from "@/types";
 import { images } from "./images";
 
-/**
- * Galeria de serviços da página inicial.
- * Substitua os arquivos em /public/images pelas fotografias reais
- * (mantendo os nomes) para atualizar as imagens aqui automaticamente.
- */
 export const galleryImages: GalleryImage[] = [
   {
     src: images.perfuracao.src,
@@ -28,13 +23,13 @@ export const galleryImages: GalleryImage[] = [
     caption: "Bombeamento com energia solar",
   },
   {
-    src: images.hero.src,
-    alt: images.hero.alt,
+    src: images.perfuracaoRural.src,
+    alt: images.perfuracaoRural.alt,
     caption: "Perfuração em propriedades rurais",
   },
   {
-    src: images.perfuracao.src,
-    alt: "Equipamentos e instalações para captação de água",
+    src: images.equipamentos.src,
+    alt: images.equipamentos.alt,
     caption: "Equipamentos e instalações",
   },
 ];

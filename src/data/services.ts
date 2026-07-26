@@ -19,6 +19,7 @@ export const solutions: Solution[] = [
       "Bombas para captação e elevação de água em poços, dimensionadas conforme profundidade, vazão e aplicação.",
     href: "/bombas-e-equipamentos",
     icon: Droplets,
+    iconImage: "/icons/icon-bombas-submersas.webp",
     whatsapp: "pumps",
   },
   {
@@ -28,6 +29,7 @@ export const solutions: Solution[] = [
       "Avaliação e perfuração de poços artesianos com equipe e equipamentos adequados para cada propriedade.",
     href: "/pocos-artesianos",
     icon: Drill,
+    iconImage: "/icons/icon-perfuracao-pocos.webp",
     whatsapp: "drilling",
   },
   {
@@ -37,6 +39,7 @@ export const solutions: Solution[] = [
       "Manutenção, verificação de falhas e substituição de bombas e componentes em sistemas existentes.",
     href: "/assistencia-tecnica",
     icon: Wrench,
+    iconImage: "/icons/icon-assistencia-pocos.webp",
     whatsapp: "assistance",
   },
   {
@@ -46,6 +49,7 @@ export const solutions: Solution[] = [
       "Sistemas de bombeamento alimentados por energia solar para áreas com fornecimento elétrico limitado.",
     href: "/bombeamento-solar",
     icon: Sun,
+    iconImage: "/icons/icon-bombeamento-solar.webp",
     whatsapp: "solar",
   },
   {
@@ -55,6 +59,7 @@ export const solutions: Solution[] = [
       "Componentes, controladores e acessórios para instalação, reposição e manutenção do seu sistema.",
     href: "/bombas-e-equipamentos",
     icon: Package,
+    iconImage: "/icons/icon-equipamentos.webp",
     whatsapp: "equipment",
   },
   {
@@ -64,6 +69,7 @@ export const solutions: Solution[] = [
       "Venda e instalação de hidrômetros para medição e controle do consumo de água.",
     href: "/bombas-e-equipamentos#hidrometros",
     icon: Gauge,
+    iconImage: "/icons/icon-hidrometros.webp",
     whatsapp: "hydrometer",
   },
 ];

@@ -10,13 +10,6 @@ type LogoProps = {
   priority?: boolean;
 };
 
-/**
- * Exibe a logomarca oficial da MC Locações e Serviços.
- *
- * O arquivo /public/logo/mc-locacoes-logo.svg é um PLACEHOLDER.
- * Substitua-o pela logomarca original (mesmo nome de arquivo) para
- * exibir a marca correta — sem alterar este componente.
- */
 export function Logo({ variant = "default", className, priority }: LogoProps) {
   return (
     <Link
@@ -30,18 +23,14 @@ export function Logo({ variant = "default", className, priority }: LogoProps) {
       <Image
         src={
           variant === "dark"
-            ? "/logo/mc-locacoes-logo-branca.svg"
-            : "/logo/mc-locacoes-logo.svg"
+            ? "/logo/mc-locacoes-logo-branca.png"
+            : "/logo/mc-locacoes-logo.png"
         }
         alt={site.name}
-        width={200}
-        height={50}
+        width={142}
+        height={160}
         priority={priority}
-        // A logo é um SVG (placeholder ou vetor final): não passa pelo
-        // otimizador para evitar distorção e cache. Um SVG não se beneficia
-        // da otimização de imagem.
-        unoptimized
-        className="h-11 w-auto shrink-0 xl:h-12"
+        className="h-16 w-auto shrink-0 xl:h-[4.5rem]"
       />
     </Link>
   );

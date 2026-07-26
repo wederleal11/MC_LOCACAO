@@ -23,14 +23,12 @@ export function Footer() {
               aria-label={`${site.name} — página inicial`}
               className="mb-4 inline-flex items-center rounded-lg bg-white/95 px-3 py-2"
             >
-              {/* Placeholder da logo — substitua o arquivo em /public/logo */}
               <Image
-                src="/logo/mc-locacoes-logo.svg"
+                src="/logo/mc-locacoes-logo.png"
                 alt={site.name}
-                width={196}
-                height={50}
-                unoptimized
-                className="h-11 w-auto shrink-0"
+                width={142}
+                height={160}
+                className="h-14 w-auto shrink-0"
               />
             </Link>
             <p className="text-sm leading-relaxed text-white/70">

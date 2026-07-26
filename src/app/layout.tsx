@@ -57,13 +57,13 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: `${site.name} — bombas, poços artesianos e bombeamento solar`,
     description: site.description,
-    images: [{ url: "/images/og-mc-locacoes.svg", width: 1200, height: 630, alt: site.name }],
+    images: [{ url: "/images/og-mc-locacoes.png", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: site.name,
     description: site.description,
-    images: ["/images/og-mc-locacoes.svg"],
+    images: ["/images/og-mc-locacoes.png"],
   },
 };
 

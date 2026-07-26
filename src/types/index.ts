@@ -12,6 +12,7 @@ export type Solution = {
   description: string;
   href: string;
   icon: LucideIcon;
+  iconImage?: string;
   whatsapp: WhatsappContext;
 };
 

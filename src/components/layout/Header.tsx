@@ -50,7 +50,7 @@ export function Header() {
           : "border-transparent bg-white",
       )}
     >
-      <div className="mx-auto flex h-16 w-full max-w-[90rem] items-center justify-between gap-4 px-5 lg:h-20 lg:px-8 xl:gap-8">
+      <div className="mx-auto flex h-20 w-full max-w-[90rem] items-center justify-between gap-4 px-5 lg:h-24 lg:px-8 xl:gap-8">
         <Logo priority />
 
         <nav aria-label="Navegação principal" className="hidden xl:block">
